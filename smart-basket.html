@@ -8,12 +8,19 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
   <script src="screenshot-viewer.js" defer></script>
+  <script src="smart-basket-download.js" defer></script>
 </head>
 <body>
   <main class="wrap section gallery-page" aria-labelledby="gallery-title">
     <a class="text-link" href="index.html#smart-basket">← Back to portfolio</a>
     <h1 id="gallery-title">Smart Basket</h1>
     <p>See how the Android app handles shopping lists, basket totals, barcode scanning and currency selection. Select a screenshot to view it.</p>
+    <section class="preview-download" aria-labelledby="preview-title">
+      <h2 id="preview-title">Android preview</h2>
+      <p>This early build is for testing. Check product details and shelf prices before buying. Uninstalling the preview can remove your saved lists.</p>
+      <p><a id="preview-download" class="button" hidden>Download Android APK</a></p>
+      <p id="preview-status">The preview download will appear here when it is available.</p>
+    </section>
     <div class="screenshot-gallery">
       <figure>
         <a href="assets/smart-basket/01-splash.png" aria-label="Open full-size screenshot of launch screen">
