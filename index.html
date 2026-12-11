@@ -8,6 +8,8 @@
   <title>Melchizedek Toteng | Business Systems &amp; Technology Delivery</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="workspace-prototype.css">
+  <script src="workspace-prototype.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -20,19 +22,46 @@
       <div class="hero wrap">
         <div>
           <p class="eyebrow"><span class="dot"></span> Business systems &amp; technology delivery · Botswana</p>
-          <h1 id="intro">Melchizedek<br>Toteng<span class="accent">.</span></h1>
-          <p class="lede">I work with stakeholders to understand how their teams operate, turn requirements into software and support the rollout. My experience spans engineering, business analysis and delivery across public services, education and logistics.</p>
+          <p class="workspace-name">Melchizedek Toteng</p>
+          <h1 id="intro">Complex workflows.<br><em>Usable software.</em></h1>
+          <p class="lede">I connect business needs with working systems. From requirements and accessible interfaces to APIs and rollout, I help teams turn complex processes into software people can use.</p>
           <div class="actions"><a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="text-link" href="#experience">See my experience <span aria-hidden="true">↗</span></a></div>
         </div>
-        <div class="hero-art">
-          <div class="grid-pattern" aria-hidden="true"></div>
-          <div class="record">
-            <div class="record-head"><span class="record-icon" aria-hidden="true">⌗</span><strong>Systems I’ve worked on</strong></div>
-            <div class="record-line"><strong>Public services</strong><span>Land records and title deeds</span></div>
-            <div class="record-line"><strong>Education</strong><span>Assessment and reporting</span></div>
-            <div class="record-line"><strong>Logistics</strong><span>Waybill tracking</span></div>
-            <div class="record-line"><strong>Community</strong><span>Membership and events</span></div>
+        <div class="workspace">
+          <div class="workspace-top"><span class="workspace-lights" aria-hidden="true">● ● ●</span><span>Melchizedek’s workspace</span><span class="workspace-status">Interactive demo</span></div>
+          <div class="workspace-tabs" role="tablist" aria-label="Explore my work">
+            <button id="tab-build" role="tab" aria-selected="true" aria-controls="panel-build">Build</button>
+            <button id="tab-analyse" role="tab" aria-selected="false" aria-controls="panel-analyse" tabindex="-1">Analyse</button>
+            <button id="tab-connect" role="tab" aria-selected="false" aria-controls="panel-connect" tabindex="-1">Connect</button>
           </div>
+          <div id="panel-build" role="tabpanel" aria-labelledby="tab-build" class="workspace-panel">
+            <div class="workspace-heading"><h2>From idea to delivery</h2><p>Move a task through the workflow.</p></div>
+            <div class="demo-board">
+              <div><h3>To do</h3><button class="demo-task" data-stage="0">Understand the workflow <span>Move to In progress →</span></button></div>
+              <div><h3>In progress</h3><button class="demo-task" data-stage="1">Build the interface <span>Move to Done →</span></button></div>
+              <div><h3>Done</h3><button class="demo-task" data-stage="2">Define acceptance criteria <span>Move to To do ↺</span></button></div>
+            </div>
+            <p class="demo-feedback" role="status">Select a task to move it to the next stage.</p>
+            <a href="#personal">Explore personal projects ↗</a>
+          </div>
+          <div id="panel-analyse" role="tabpanel" aria-labelledby="tab-analyse" class="workspace-panel" hidden>
+            <div class="workspace-heading"><h2>Make the data useful</h2><p>Illustrative assessment reporting.</p></div>
+            <div class="report-filters" aria-label="Reporting period"><button aria-pressed="true" data-period="term">This term</button><button aria-pressed="false" data-period="year">This year</button></div>
+            <div class="demo-chart" aria-label="Illustrative assessment completion rates">
+              <div><span>Engineering</span><meter min="0" max="100" value="82">82%</meter><strong>82%</strong></div>
+              <div><span>Business</span><meter min="0" max="100" value="94">94%</meter><strong>94%</strong></div>
+              <div><span>Computing</span><meter min="0" max="100" value="76">76%</meter><strong>76%</strong></div>
+            </div>
+            <p class="report-note" role="status">This term · assessment completion · sample data</p>
+            <a href="#work">Explore reporting and enterprise work ↗</a>
+          </div>
+          <div id="panel-connect" role="tabpanel" aria-labelledby="tab-connect" class="workspace-panel" hidden>
+            <div class="workspace-heading"><h2>See the whole system</h2><p>Select a layer to explore its role.</p></div>
+            <div class="system-flow"><button data-layer="interface" aria-pressed="true">Interface</button><span aria-hidden="true">↔</span><button data-layer="api" aria-pressed="false">API</button><span aria-hidden="true">↔</span><button data-layer="data" aria-pressed="false">Data</button></div>
+            <p class="layer-description" role="status">Accessible interfaces and reusable components help people complete their work.</p>
+            <a href="#work">Explore integration work ↗</a>
+          </div>
+          <div class="workspace-bottom"><span>Requirements → implementation → delivery</span><span aria-hidden="true">↗</span></div>
         </div>
       </div>
     </section>
@@ -56,7 +85,7 @@
     <section id="experience" class="experience section" aria-labelledby="experience-title">
       <div class="wrap experience-layout">
         <div>
-          <h2 id="experience-title">Experience</h2>
+          <h2 id="experience-title">Experience<span class="accent">.</span></h2>
           <p>8+ years developing and supporting enterprise applications.</p>
           <p class="degree">BSc (Hons) in Computer Systems Engineering</p>
           <div class="leadership">
@@ -71,15 +100,16 @@
         <ol class="timeline">
           <li><p class="eyebrow">Nov 2023 – Sep 2026 · Remote</p><h3>Software Developer</h3><p><strong>Enkon Information Systems</strong></p><p>Fixed bugs, delivered requested features, built reusable Angular components and brought Integral-LIS into WCAG compliance.</p></li>
           <li><p class="eyebrow">Nov 2021 – Oct 2023 · Botswana</p><h3>Software Developer</h3><p><strong>Enkon Technologies Botswana</strong></p><p>Gathered requirements and helped write technical specifications for the Ministry of Lands. Developed multiple features, including deceased-estate workflows, and built reusable Angular components and APIs. Deployed releases to UA, staging and production.</p></li>
-          <li><p class="eyebrow">Sep 2016 – Oct 2021 · Botswana</p><h3>System Engineer</h3><p><strong>BaseNet Solutions</strong></p><p>Developed dashboards and reporting for technical colleges, gathered requirements, trained users and supervised interns.</p></li>
+          <li><p class="eyebrow">Sep 2016 – Oct 2021 · Botswana</p><h3>System Engineer</h3><p><strong>BaseNet Solutions</strong></p><p>Developed dashboards and reporting for technical colleges, gathered requirements and supervised interns. Trained users, including independently scheduling and delivering one-to-one sessions for the freight logistics system.</p></li>
           <li><p class="eyebrow">Aug 2014 – Jul 2015 · Botswana</p><h3>Network Administrator</h3><p><strong>Aluvium Security Solutions (BUTNET)</strong></p><p>Installed and configured MikroTik routers, monitored network availability and diagnosed connectivity problems for commercial clients across multiple sites.</p></li>
         </ol>
       </div>
     </section>
     <section id="work" class="wrap section" aria-labelledby="work-title">
-      <div class="section-head"><h2 id="work-title">Selected work</h2><p>Systems I helped develop, integrate and support.</p></div>
+      <div class="section-head"><h2 id="work-title">Selected work<span class="accent">.</span></h2><p>Systems I helped develop, integrate and support.</p></div>
       <div class="projects">
         <article class="project featured">
+          <div class="project-preview enterprise-preview" aria-label="Illustrative land administration workflow"><div class="preview-nodes"><span>Application</span><span>Review</span><span>Registration</span></div><small>Workflow illustration</small></div>
           <p class="eyebrow">Enkon Technologies Botswana</p>
           <h3>Botswana Government Land Information System</h3>
           <p>I developed and supported software for planning, conveyancing, land records and title deed issuance.</p>
@@ -90,6 +120,7 @@
           </details>
         </article>
         <article class="project">
+            <div class="project-preview diagram-preview" aria-label="Illustrative Integral-LIS workflow"><div class="preview-nodes"><span>Contracts</span><span>Properties</span><span>Reports</span></div><small>Workflow illustration</small></div>
           <p class="eyebrow">Enkon Information Systems · Remote</p>
           <h3>Integral-LIS</h3>
           <p>Integral-LIS is Enkon’s web-based platform for managing land and real estate. It supports property records, contracts, GIS mapping and reporting.</p>
@@ -97,17 +128,21 @@
           <p class="project-link"><a class="text-link" href="https://www.enkon.com/">Integral-LIS on Enkon’s website <span aria-hidden="true">↗</span></a></p>
         </article>
         <article class="project">
+            <div class="project-preview diagram-preview" aria-label="Illustrative Quality Assurance Information System workflow"><div class="preview-nodes"><span>Assessments</span><span>Dashboards</span><span>Reports</span></div><small>Workflow illustration</small></div>
           <p class="eyebrow">Education · Multi-tenant reporting</p>
           <h3>Quality Assurance Information System</h3>
           <p>I helped technical colleges process assessments and review results through dashboards and reports.</p>
           <details><summary>My contribution</summary><p>I contributed configurable dashboards, a dynamic query builder, role-based permissions and reporting. I also deployed the system to IIS, incorporated feedback from user testing and trained users.</p></details>
         </article>
         <article class="project">
+            <div class="project-preview diagram-preview" aria-label="Illustrative Freight Logistics Platform workflow"><div class="preview-nodes"><span>Waybill</span><span>Tracking</span><span>Delivery</span></div><small>Workflow illustration</small></div>
           <p class="eyebrow">Logistics · Integration</p>
           <h3>Freight Logistics Platform</h3>
           <p>I contributed to administration and customer portals with waybill tracking and integration with an existing logistics system.</p>
+          <p>I also trained users on the system through one-to-one sessions, coordinating schedules directly with each user and delivering the training myself.</p>
         </article>
         <article class="project">
+            <div class="project-preview diagram-preview" aria-label="Illustrative Angular Component Library workflow"><div class="preview-nodes"><span>Inputs</span><span>Components</span><span>Interfaces</span></div><small>Workflow illustration</small></div>
           <p class="eyebrow">Frontend · Shared components</p>
           <h3>Angular Component Library</h3>
           <p>I built reusable Angular components at both Enkon Information Systems and Enkon Technologies Botswana to keep interfaces consistent.</p>
@@ -117,11 +152,13 @@
         <h3>Freelance projects</h3>
         <div class="projects">
           <article class="project">
+            <div class="project-preview diagram-preview" aria-label="Illustrative Local Resort Finder workflow"><div class="preview-nodes"><span>Discover</span><span>Choose</span><span>Book</span></div><small>Workflow illustration</small></div>
             <p class="eyebrow">Travel · Booking</p>
             <h4>Local Resort Finder</h4>
             <p>I built a client website where visitors could discover local resorts and make bookings.</p>
           </article>
           <article class="project">
+            <div class="project-preview diagram-preview" aria-label="Illustrative Fleet Management Prototype workflow"><div class="preview-nodes"><span>Vehicles</span><span>Fleet overview</span><span>Browser storage</span></div><small>Workflow illustration</small></div>
             <p class="eyebrow">Fleet operations · Client demo</p>
             <h4>Fleet Management Prototype</h4>
             <p>I built a fleet management prototype for client demonstrations. The demo stored all its data locally in the browser.</p>
@@ -131,34 +168,46 @@
     </section>
     <section id="personal" class="personal section" aria-labelledby="personal-title">
       <div class="wrap">
-        <h2 id="personal-title">Personal projects</h2>
+        <h2 id="personal-title">Personal projects<span class="accent">.</span></h2>
         <div class="projects">
+          <article class="project visual-project need-preview">
+            <a class="project-preview desktop-preview" href="assets/need-to-do/article.html"><img src="assets/need-to-do/02-mind-map.png" alt="Need to Do mind map connecting thoughts" loading="lazy"></a>
+            <p class="eyebrow">Personal productivity · Agentic development</p>
+            <h3>Need to Do</h3>
+            <p>Tasks, Markdown notes and a mind map, shaped around how I work. An experiment in building and refining a tool with AI.</p>
+            <p class="project-link"><a class="text-link" href="assets/need-to-do/article.html">Read the build story ↗</a></p>
+          </article>
           <article class="project">
+            <a class="project-preview desktop-preview live-preview" href="https://maloko.netlify.app/#/"><img src="assets/project-previews/maloko.jpg" width="1920" height="1000" alt="Maloko landing page with community registration and membership features" loading="lazy"></a>
             <p class="eyebrow">React · In development</p>
             <h3>Maloko</h3>
             <p>A community management app I’m building to help groups organise membership, contributions, campaigns and events.</p>
             <p class="project-link"><a class="text-link" href="https://maloko.netlify.app/#/">Open Maloko <span aria-hidden="true">↗</span></a></p>
           </article>
-          <article id="smart-basket" class="project">
+          <article id="smart-basket" class="project visual-project">
+            <a class="project-preview basket-preview" href="smart-basket.html" aria-label="View Smart Basket screenshots"><img src="assets/smart-basket/04-to-buy.png" alt="Smart Basket shopping list with item prices"><img src="assets/smart-basket/05-in-basket.png" alt="Smart Basket basket total"></a>
             <p class="eyebrow">.NET MAUI · Android</p>
             <h3>Smart Basket</h3>
             <p>An Android shopping app I built with barcode scanning, text recognition and local storage.</p>
             <p class="project-link"><a class="text-link" href="smart-basket.html">View Smart Basket screenshots <span aria-hidden="true">↗</span></a></p>
           </article>
           <article class="project">
+            <a class="project-preview desktop-preview live-preview finance-preview" href="https://mfintrk.netlify.app/"><img src="assets/project-previews/finance-tracker.jpg" width="1920" height="1000" alt="Finance Tracker budget overview and category checklist" loading="lazy"></a>
             <p class="eyebrow">Personal finance</p>
             <h3>Finance Tracker</h3>
             <p>A budgeting app I built with shopping lists and tools for tracking personal spending.</p>
             <p class="project-link"><a class="text-link" href="https://mfintrk.netlify.app/">Open Finance Tracker <span aria-hidden="true">↗</span></a></p>
           </article>
           <article class="project">
-            <p class="eyebrow">Browser game</p>
-            <h3>Typing Game</h3>
-            <p>A browser-based game I built to practise typing speed and accuracy.</p>
-            <p class="project-link"><a class="text-link" href="https://meltoteng.github.io/typing-game/">Play Typing Game <span aria-hidden="true">↗</span></a></p>
-            <p class="project-link"><a class="text-link" href="https://github.com/MelToteng/typing-game">Typing Game source code <span aria-hidden="true">↗</span></a></p>
+            <a class="project-preview desktop-preview live-preview" href="https://meltoteng.github.io/typing-game/"><img src="assets/project-previews/typing-game.jpg" width="1535" height="742" alt="Typing Arcade home screen with six colourful letter and word games" loading="lazy"></a>
+            <p class="eyebrow">Browser games · Letters and words</p>
+            <h3>Typing Arcade</h3>
+            <p>A browser-based collection I built for practising letters, words and typing through six games: Picture Match, Tap Tap, Falling Letters, Falling Words, Hear &amp; Spell and Unscramble.</p>
+            <p class="project-link"><a class="text-link" href="https://meltoteng.github.io/typing-game/">Play Typing Arcade <span aria-hidden="true">↗</span></a></p>
+            <p class="project-link"><a class="text-link" href="https://github.com/MelToteng/typing-game">Typing Arcade source code <span aria-hidden="true">↗</span></a></p>
           </article>
           <article class="project">
+            <div class="project-preview diagram-preview" aria-label="Illustrative Phonics Reading Buddy workflow"><div class="preview-nodes"><span>Listen</span><span>Read aloud</span><span>Feedback</span></div><small>Workflow illustration</small></div>
             <p class="eyebrow">Education · React and Gemini</p>
             <h3>Phonics Reading Buddy</h3>
             <p>A reading coach that highlights words as children practise reading aloud and uses Gemini to offer feedback on their pronunciation.</p>
